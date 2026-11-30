@@ -1,13 +1,18 @@
+import "reflect-metadata";
+
 import express, { NextFunction } from "express";
 import logger from "./config/logger";
 import { HttpError } from "http-errors";
 import { Request, Response } from "express";
+import authRouter from "./routes/auth";
 
 const app = express();
 
 app.get("/", (req, res) => {
   res.status(200).send("Welcome to auth service");
 });
+
+app.use("/auth", authRouter);
 
 //global error handler
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
