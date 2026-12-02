@@ -9,7 +9,7 @@
     // See also https://aka.ms/tsconfig/module
     "module": "nodenext",
     "target": "esnext",
-    "types": ["node","jest"],
+    "types": ["node", "jest"],
     // For nodejs:
     "lib": ["ES6"],
     // "types": ["node"],
@@ -41,6 +41,6 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
     "emitDecoratorMetadata": true,
-    "experimentalDecorators": true,
+    "experimentalDecorators": true
   }
 }
